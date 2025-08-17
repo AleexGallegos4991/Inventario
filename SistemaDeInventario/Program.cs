@@ -10,6 +10,7 @@ namespace SistemaDeInventario
     {
         static void Main(string[] args)
         {
+            Console.ReadKey();
         }
     }
 }
