@@ -44,6 +44,24 @@ namespace SistemaDeInventario
             lista.Add(producto);
             Console.WriteLine("Producto agregado correctamente!\n");
         }
+        public void Eliminar()
+        {
+            Console.WriteLine("\n *** Eliminar Producto ***");
+            Console.Write("Introduce el nombre del producto a eliminar: ");
+            string productoEliminar = Console.ReadLine();
+            Producto contactoEncontrado = lista
+                .FirstOrDefault(c => c.Nombre.Equals(productoEliminar, StringComparison.OrdinalIgnoreCase));
+
+            if (contactoEncontrado != null)
+            {
+                lista.Remove(contactoEncontrado);
+                Console.WriteLine($"Producto '{contactoEncontrado.Nombre}' eliminado.");
+            }
+            else
+            {
+                Console.WriteLine("Producto no encontrado.");
+            }
+        }
 
     }
 }
