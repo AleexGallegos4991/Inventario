@@ -31,5 +31,19 @@ namespace SistemaDeInventario
             }
         }
 
+        public void Agregar()
+        {
+            Console.WriteLine("\n*** Agregar Producto ***");
+            Console.Write("Introduce el nombre del producto: ");
+            Nombre = Console.ReadLine();
+            Console.Write("Introduce el precio: ");
+            Precio = double.Parse(Console.ReadLine());
+            Console.Write("Introduce la cantidad: ");
+            Cantidad = int.Parse(Console.ReadLine());
+            Producto producto = new Producto(Nombre, Precio, Cantidad);
+            lista.Add(producto);
+            Console.WriteLine("Producto agregado correctamente!\n");
+        }
+
     }
 }
