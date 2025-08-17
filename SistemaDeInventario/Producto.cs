@@ -13,6 +13,7 @@ namespace SistemaDeInventario
         public int Cantidad { get; set; }
         
         List<Producto> lista = new List<Producto>();
+        public int Opcion = 0;
 
         public Producto() { }
         public Producto(string nombre, double precio, int cantidad)
@@ -87,6 +88,40 @@ namespace SistemaDeInventario
             else
             {
                 Console.WriteLine("Producto no encontrado.");
+            }
+        }
+        public void Menu()
+        {
+            while (Opcion != 5)
+            {
+                Console.WriteLine("\nSelecciona una opcion:\n" +
+                    "1.Visualizar producto\n" +
+                    "2.Agregar producto\n" +
+                    "3.Modificar producto\n" +
+                    "4.Eliminar producto\n" +
+                    "5.SALIR");
+                Console.Write("Opcion: ");
+                Opcion = int.Parse(Console.ReadLine());
+                switch (Opcion)
+                {
+                    case 1:
+                        Mostrar();
+                        break;
+                    case 2:
+                        Agregar();
+                        break;
+                    case 3:
+                        Modificar();
+                        break;
+                    case 4:
+                        Eliminar();
+                        break;
+                    case 5:
+                        Console.WriteLine("Saliendo...");
+                        break;
+                    default:
+                        break;
+                }
             }
         }
     }
