@@ -3,12 +3,12 @@
   "WorkspaceRootPath": "C:\\Users\\alexg\\OneDrive\\Escritorio\\SistemaDeInventario\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{693C6C10-6089-40C8-A576-5C26D0394444}|SistemaDeInventario\\SistemaDeInventario.csproj|c:\\users\\alexg\\onedrive\\escritorio\\sistemadeinventario\\sistemadeinventario\\producto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{693C6C10-6089-40C8-A576-5C26D0394444}|SistemaDeInventario\\SistemaDeInventario.csproj|solutionrelative:sistemadeinventario\\producto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{693C6C10-6089-40C8-A576-5C26D0394444}|SistemaDeInventario\\SistemaDeInventario.csproj|C:\\Users\\alexg\\OneDrive\\Escritorio\\SistemaDeInventario\\sistemadeinventario\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{693C6C10-6089-40C8-A576-5C26D0394444}|SistemaDeInventario\\SistemaDeInventario.csproj|solutionrelative:sistemadeinventario\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{693C6C10-6089-40C8-A576-5C26D0394444}|SistemaDeInventario\\SistemaDeInventario.csproj|c:\\users\\alexg\\onedrive\\escritorio\\sistemadeinventario\\sistemadeinventario\\producto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{693C6C10-6089-40C8-A576-5C26D0394444}|SistemaDeInventario\\SistemaDeInventario.csproj|solutionrelative:sistemadeinventario\\producto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -18,7 +18,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Bookmark",
@@ -26,28 +26,29 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "Producto.cs",
               "DocumentMoniker": "C:\\Users\\alexg\\OneDrive\\Escritorio\\SistemaDeInventario\\SistemaDeInventario\\Producto.cs",
               "RelativeDocumentMoniker": "SistemaDeInventario\\Producto.cs",
               "ToolTip": "C:\\Users\\alexg\\OneDrive\\Escritorio\\SistemaDeInventario\\SistemaDeInventario\\Producto.cs",
               "RelativeToolTip": "SistemaDeInventario\\Producto.cs",
-              "ViewState": "AgIAACIAAAAAAAAAAAAwwD0AAAArAAAAAAAAAA==",
+              "ViewState": "AgIAADsAAAAAAAAAAAAAAFQAAAA4AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-08-17T05:27:07.27Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\alexg\\OneDrive\\Escritorio\\SistemaDeInventario\\SistemaDeInventario\\Program.cs",
               "RelativeDocumentMoniker": "SistemaDeInventario\\Program.cs",
               "ToolTip": "C:\\Users\\alexg\\OneDrive\\Escritorio\\SistemaDeInventario\\SistemaDeInventario\\Program.cs",
               "RelativeToolTip": "SistemaDeInventario\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAeAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-17T05:20:16.958Z"
+              "WhenOpened": "2025-08-17T05:20:16.958Z",
+              "EditorCaption": ""
             }
           ]
         }

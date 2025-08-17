@@ -1,0 +1,7 @@
+C:\Users\alexg\OneDrive\Escritorio\SistemaDeInventario\SistemaDeInventario\bin\Debug\SistemaDeInventario.exe.config
+C:\Users\alexg\OneDrive\Escritorio\SistemaDeInventario\SistemaDeInventario\bin\Debug\SistemaDeInventario.exe
+C:\Users\alexg\OneDrive\Escritorio\SistemaDeInventario\SistemaDeInventario\bin\Debug\SistemaDeInventario.pdb
+C:\Users\alexg\OneDrive\Escritorio\SistemaDeInventario\SistemaDeInventario\obj\Debug\SistemaDeInventario.csproj.AssemblyReference.cache
+C:\Users\alexg\OneDrive\Escritorio\SistemaDeInventario\SistemaDeInventario\obj\Debug\SistemaDeInventario.csproj.CoreCompileInputs.cache
+C:\Users\alexg\OneDrive\Escritorio\SistemaDeInventario\SistemaDeInventario\obj\Debug\SistemaDeInventario.exe
+C:\Users\alexg\OneDrive\Escritorio\SistemaDeInventario\SistemaDeInventario\obj\Debug\SistemaDeInventario.pdb

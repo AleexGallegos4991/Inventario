@@ -49,19 +49,45 @@ namespace SistemaDeInventario
             Console.WriteLine("\n *** Eliminar Producto ***");
             Console.Write("Introduce el nombre del producto a eliminar: ");
             string productoEliminar = Console.ReadLine();
-            Producto contactoEncontrado = lista
+            Producto productoEncontrado = lista
                 .FirstOrDefault(c => c.Nombre.Equals(productoEliminar, StringComparison.OrdinalIgnoreCase));
 
-            if (contactoEncontrado != null)
+            if (productoEncontrado != null)
             {
-                lista.Remove(contactoEncontrado);
-                Console.WriteLine($"Producto '{contactoEncontrado.Nombre}' eliminado.");
+                lista.Remove(productoEncontrado);
+                Console.WriteLine($"Producto '{productoEncontrado.Nombre}' eliminado.");
             }
             else
             {
                 Console.WriteLine("Producto no encontrado.");
             }
         }
+        public void Modificar()
+        {
+            Console.WriteLine("\n *** Modificar Producto ***");
+            Console.Write("Introduce el nombre del producto a modificar: ");
+            string productoModificar = Console.ReadLine();
+            Producto productoEncontrado = lista
+                .FirstOrDefault(c => c.Nombre.Equals(productoModificar, StringComparison.OrdinalIgnoreCase));
 
+            if (productoEncontrado != null)
+            {
+                Console.WriteLine($"Producto encontrado: {productoEncontrado.Nombre} - Precio: {productoEncontrado.Precio} - Cantidad: {productoEncontrado.Cantidad}");
+                Console.Write("Introduce el nombre del producto a modificar: ");
+                Nombre = Console.ReadLine();
+                Console.Write("Introduce el precio: ");
+                Precio = double.Parse(Console.ReadLine());
+                Console.Write("Introduce la cantidad: ");
+                Cantidad = int.Parse(Console.ReadLine());
+                productoEncontrado.Nombre = Nombre;
+                productoEncontrado.Precio = Precio;
+                productoEncontrado.Cantidad = Cantidad;
+                Console.WriteLine($"Producto actualizado: {productoEncontrado.Nombre} - Precio: {productoEncontrado.Precio} - Cantidad: {productoEncontrado.Cantidad}");
+            }
+            else
+            {
+                Console.WriteLine("Producto no encontrado.");
+            }
+        }
     }
 }
