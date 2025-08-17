@@ -5,3 +5,4 @@ C:\Users\alexg\OneDrive\Escritorio\SistemaDeInventario\SistemaDeInventario\obj\D
 C:\Users\alexg\OneDrive\Escritorio\SistemaDeInventario\SistemaDeInventario\obj\Debug\SistemaDeInventario.csproj.CoreCompileInputs.cache
 C:\Users\alexg\OneDrive\Escritorio\SistemaDeInventario\SistemaDeInventario\obj\Debug\SistemaDeInventario.exe
 C:\Users\alexg\OneDrive\Escritorio\SistemaDeInventario\SistemaDeInventario\obj\Debug\SistemaDeInventario.pdb
+C:\Users\alexg\OneDrive\Escritorio\SistemaDeInventario\SistemaDeInventario\obj\Debug\SistemaDeInventario.exe.config

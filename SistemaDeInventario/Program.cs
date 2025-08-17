@@ -10,7 +10,8 @@ namespace SistemaDeInventario
     {
         static void Main(string[] args)
         {
-            
+            Producto producto = new Producto();
+            producto.Menu();
             Console.ReadKey();
         }
     }

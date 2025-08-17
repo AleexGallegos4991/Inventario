@@ -25,7 +25,7 @@ namespace SistemaDeInventario
 
         public void Mostrar()
         {
-            Console.WriteLine("*** Lista de productos ***");
+            Console.WriteLine("\n*** Lista de productos ***");
             foreach (Producto productos in lista)
             {
                 Console.WriteLine($"Nombre Producto: {productos.Nombre} - Precio: {productos.Precio} - Cantidad: {productos.Cantidad}");
